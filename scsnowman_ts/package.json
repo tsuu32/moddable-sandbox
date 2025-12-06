@@ -2,7 +2,7 @@
 	"name": "scsnowman_ts",
 	"version": "1.0.0",
 	"devDependencies": {
-		"@moddable/typings": "^1.0.0",
+		"@moddable/typings": "^6.1.0",
 		"typescript": "^5.9.3"
 	},
 	"main": "dist/main.js",
